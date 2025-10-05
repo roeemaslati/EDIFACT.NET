@@ -1,0 +1,179 @@
+{
+  "version": 3,
+  "targets": {
+    "net6.0": {
+      "EdiFabric/10.7.5": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/EdiFabric.dll": {}
+        },
+        "runtime": {
+          "lib/net6.0/EdiFabric.dll": {}
+        }
+      },
+      "EdiFabric.Templates.Edifact/2.7.6": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/EdiFabric.Templates.Edifact.dll": {}
+        },
+        "runtime": {
+          "lib/net6.0/EdiFabric.Templates.Edifact.dll": {}
+        }
+      },
+      "EdiFabric.Examples.EDIFACT.Common/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v6.0",
+        "dependencies": {
+          "EdiFabric": "10.7.5",
+          "EdiFabric.Templates.Edifact": "2.7.6"
+        },
+        "compile": {
+          "bin/placeholder/EdiFabric.Examples.EDIFACT.Common.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/EdiFabric.Examples.EDIFACT.Common.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EdiFabric/10.7.5": {
+      "sha512": "4W2hMAXOCA/jy6SX4CzrKYCCGqp8rb7Yc0l1lhvB6xqQJo31Ul5EQblCsZuWxr7XitI49DLYt9WUIVOKUgJV+Q==",
+      "type": "package",
+      "path": "edifabric/10.7.5",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "edifabric-logo.png",
+        "edifabric.10.7.5.nupkg.sha512",
+        "edifabric.nuspec",
+        "eula.txt",
+        "lib/net45/EdiFabric.dll",
+        "lib/net48/EdiFabric.dll",
+        "lib/net6.0/EdiFabric.dll",
+        "lib/net7.0/EdiFabric.dll",
+        "lib/net8.0/EdiFabric.dll",
+        "lib/net9.0/EdiFabric.dll"
+      ]
+    },
+    "EdiFabric.Templates.Edifact/2.7.6": {
+      "sha512": "iEe6b+3umhyyjDDrCRmZEcMm0yDL8S3ULqbotyKkfiS9R2oh/SiSxOD5lgxG8QSnZyWG8VZBEQIYZIh4Xtb3gw==",
+      "type": "package",
+      "path": "edifabric.templates.edifact/2.7.6",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "edifabric-logo.png",
+        "edifabric.templates.edifact.2.7.6.nupkg.sha512",
+        "edifabric.templates.edifact.nuspec",
+        "eula.txt",
+        "lib/net45/EdiFabric.Templates.Edifact.dll",
+        "lib/net6.0/EdiFabric.Templates.Edifact.dll"
+      ]
+    },
+    "EdiFabric.Examples.EDIFACT.Common/1.0.0": {
+      "type": "project",
+      "path": "../EdiFabric.Examples.EDIFACT.Common/EdiFabric.Examples.EDIFACT.Common.csproj",
+      "msbuildProject": "../EdiFabric.Examples.EDIFACT.Common/EdiFabric.Examples.EDIFACT.Common.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net6.0": [
+      "EdiFabric >= 10.7.5",
+      "EdiFabric.Examples.EDIFACT.Common >= 1.0.0",
+      "EdiFabric.Templates.Edifact >= 2.7.6"
+    ]
+  },
+  "packageFolders": {
+    "/home/ubuntu/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/workspace/NET 6/EdiFabric.Examples.EDIFACT.Api/EdiFabric.Examples.EDIFACT.Api.csproj",
+      "projectName": "EdiFabric.Examples.EDIFACT.Api",
+      "projectPath": "/workspace/NET 6/EdiFabric.Examples.EDIFACT.Api/EdiFabric.Examples.EDIFACT.Api.csproj",
+      "packagesPath": "/home/ubuntu/.nuget/packages/",
+      "outputPath": "/workspace/NET 6/EdiFabric.Examples.EDIFACT.Api/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/home/ubuntu/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net6.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "projectReferences": {
+            "/workspace/NET 6/EdiFabric.Examples.EDIFACT.Common/EdiFabric.Examples.EDIFACT.Common.csproj": {
+              "projectPath": "/workspace/NET 6/EdiFabric.Examples.EDIFACT.Common/EdiFabric.Examples.EDIFACT.Common.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net6.0": {
+        "targetAlias": "net6.0",
+        "dependencies": {
+          "EdiFabric": {
+            "target": "Package",
+            "version": "[10.7.5, )"
+          },
+          "EdiFabric.Templates.Edifact": {
+            "target": "Package",
+            "version": "[2.7.6, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[6.0.36, 6.0.36]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.linux-x64",
+            "version": "[6.0.36, 6.0.36]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[6.0.36, 6.0.36]"
+          }
+        ],
+        "frameworkReferences": {
+          "Microsoft.AspNetCore.App": {
+            "privateAssets": "none"
+          },
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/workspace/.dotnet/sdk/8.0.414/RuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

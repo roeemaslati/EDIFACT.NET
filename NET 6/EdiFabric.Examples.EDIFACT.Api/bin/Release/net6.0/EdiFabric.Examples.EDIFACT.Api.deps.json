@@ -1,0 +1,75 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "EdiFabric.Examples.EDIFACT.Api/1.0.0": {
+        "dependencies": {
+          "EdiFabric": "10.7.5",
+          "EdiFabric.Examples.EDIFACT.Common": "1.0.0",
+          "EdiFabric.Templates.Edifact": "2.7.6"
+        },
+        "runtime": {
+          "EdiFabric.Examples.EDIFACT.Api.dll": {}
+        }
+      },
+      "EdiFabric/10.7.5": {
+        "runtime": {
+          "lib/net6.0/EdiFabric.dll": {
+            "assemblyVersion": "10.7.5.0",
+            "fileVersion": "10.7.5.0"
+          }
+        }
+      },
+      "EdiFabric.Templates.Edifact/2.7.6": {
+        "runtime": {
+          "lib/net6.0/EdiFabric.Templates.Edifact.dll": {
+            "assemblyVersion": "2.7.6.0",
+            "fileVersion": "2.7.6.0"
+          }
+        }
+      },
+      "EdiFabric.Examples.EDIFACT.Common/1.0.0": {
+        "dependencies": {
+          "EdiFabric": "10.7.5",
+          "EdiFabric.Templates.Edifact": "2.7.6"
+        },
+        "runtime": {
+          "EdiFabric.Examples.EDIFACT.Common.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EdiFabric.Examples.EDIFACT.Api/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "EdiFabric/10.7.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4W2hMAXOCA/jy6SX4CzrKYCCGqp8rb7Yc0l1lhvB6xqQJo31Ul5EQblCsZuWxr7XitI49DLYt9WUIVOKUgJV+Q==",
+      "path": "edifabric/10.7.5",
+      "hashPath": "edifabric.10.7.5.nupkg.sha512"
+    },
+    "EdiFabric.Templates.Edifact/2.7.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iEe6b+3umhyyjDDrCRmZEcMm0yDL8S3ULqbotyKkfiS9R2oh/SiSxOD5lgxG8QSnZyWG8VZBEQIYZIh4Xtb3gw==",
+      "path": "edifabric.templates.edifact/2.7.6",
+      "hashPath": "edifabric.templates.edifact.2.7.6.nupkg.sha512"
+    },
+    "EdiFabric.Examples.EDIFACT.Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

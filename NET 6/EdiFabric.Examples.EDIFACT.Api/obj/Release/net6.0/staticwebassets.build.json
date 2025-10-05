@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "IdFqiGfzdIt6TUDMQt+9wHi2YjOZd4cQiqX2jJJ3QeI=",
+  "Source": "EdiFabric.Examples.EDIFACT.Api",
+  "BasePath": "_content/EdiFabric.Examples.EDIFACT.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

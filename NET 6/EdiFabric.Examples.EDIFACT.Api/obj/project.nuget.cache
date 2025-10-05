@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "Wrjae1UkqGw=",
+  "success": true,
+  "projectFilePath": "/workspace/NET 6/EdiFabric.Examples.EDIFACT.Api/EdiFabric.Examples.EDIFACT.Api.csproj",
+  "expectedPackageFiles": [
+    "/home/ubuntu/.nuget/packages/edifabric/10.7.5/edifabric.10.7.5.nupkg.sha512",
+    "/home/ubuntu/.nuget/packages/edifabric.templates.edifact/2.7.6/edifabric.templates.edifact.2.7.6.nupkg.sha512",
+    "/home/ubuntu/.nuget/packages/microsoft.netcore.app.ref/6.0.36/microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "/home/ubuntu/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.36/microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "/home/ubuntu/.nuget/packages/microsoft.netcore.app.host.linux-x64/6.0.36/microsoft.netcore.app.host.linux-x64.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}

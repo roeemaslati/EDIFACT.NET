@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/EdiFabric.Examples.EDIFACT.Api.props" />
+</Project>
